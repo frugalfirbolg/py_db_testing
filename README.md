@@ -34,7 +34,7 @@ An `AFTER UPDATE` trigger on `users.encrypted_password` writes rows into
    From the project root:
 
    ```bash
-   docker-compose up -d
+   docker compose up -d
    ```
 
    This starts a Postgres instance with:
@@ -61,7 +61,7 @@ An `AFTER UPDATE` trigger on `users.encrypted_password` writes rows into
 With Postgres running and dependencies installed, from the project root:
 
 ```bash
-pytest
+python -m pytest
 ```
 
 The tests will:
